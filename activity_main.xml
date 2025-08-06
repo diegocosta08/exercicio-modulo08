@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/layoutPrincipal"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/fundo1"
+    android:padding="16dp">
+
+    <!-- EditText para digitar o nome -->
+    <EditText
+        android:id="@+id/editNome"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Digite seu nome"
+        android:layout_marginTop="60dp"
+        android:background="@android:drawable/edit_text"
+        android:padding="10dp" />
+
+    <!-- Botão "Trocar imagem" -->
+    <Button
+        android:id="@+id/botaoTrocar"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Trocar imagem"
+        android:layout_below="@id/editNome"
+        android:layout_marginTop="16dp"
+        android:layout_centerHorizontal="true"
+        android:backgroundTint="#6200EE"
+        android:textColor="#FFFFFF" />
+
+    <!-- TextView para exibir mensagem -->
+    <TextView
+        android:id="@+id/textMensagem"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Mensagem aparecerá aqui"
+        android:textSize="16sp"
+        android:textColor="#FFFFFF"
+        android:layout_below="@id/botaoTrocar"
+        android:layout_marginTop="24dp"
+        android:layout_centerHorizontal="true" />
+
+
+</RelativeLayout>
